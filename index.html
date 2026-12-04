@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دعوة زفاف أحمد & تسنيم | ١٢ ديسمبر ٢٠٢٦</title>
+<meta name="description" content="تتشرف عائلتا العريس والعروس بدعوتكم لحضور حفل زفاف أحمد & تسنيم يوم السبت ١٢ ديسمبر ٢٠٢٦ بقاعة لاجونا، الأقصر.">
+<meta property="og:title" content="دعوة زفاف أحمد & تسنيم">
+<meta property="og:description" content="السبت ١٢ ديسمبر ٢٠٢٦ • الساعة ٧:٠٠ مساءً • قاعة لاجونا، الأقصر">
+<meta property="og:image" content="couple.jpg">
+<meta name="theme-color" content="#0b1630">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0b1630;
+  --navy:#122247;
+  --navy-2:#1b3166;
+  --brass:#c8a35a;
+  --brass-soft:#e6cf98;
+  --mist:#e9edf5;
+  --mist-dim:#a9b4cf;
+  --display:'Aref Ruqaa','Amiri','Traditional Arabic',serif;
+  --body:'Amiri','Traditional Arabic','Times New Roman',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--body);
+  background:var(--night);
+  color:var(--mist);
+  line-height:1.9;
+  font-size:19px;
+  text-align:center;
+  overflow-x:hidden;
+}
+body.locked{overflow:hidden;height:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass-soft);outline-offset:3px}
+
+/* ---------- الغلاف: بابان وختم ---------- */
+.cover{position:fixed;inset:0;z-index:100;direction:ltr;overflow:hidden}
+.door{
+  position:absolute;top:0;bottom:0;width:50.2%;
+  background:
+    radial-gradient(circle at 50% 50%,rgba(200,163,90,.10) 0 1px,transparent 1.5px) 0 0/26px 26px,
+    linear-gradient(180deg,var(--night),var(--navy) 60%,var(--night));
+  transition:transform 1.3s cubic-bezier(.77,0,.18,1);
+}
+.door.l{left:0;border-right:1px solid rgba(200,163,90,.55)}
+.door.r{right:0;border-left:1px solid rgba(200,163,90,.55)}
+.cover.open .door.l{transform:translateX(-101%)}
+.cover.open .door.r{transform:translateX(101%)}
+.cover-center{
+  position:absolute;inset:0;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:26px;padding:24px;
+  direction:rtl;transition:opacity .5s ease,transform .6s ease;
+}
+.cover.open .cover-center{opacity:0;transform:scale(1.15);pointer-events:none}
+.seal{
+  width:148px;height:148px;border-radius:50%;border:0;cursor:pointer;
+  background:radial-gradient(circle at 35% 30%,#f0dba6,var(--brass) 45%,#8f6d2e 100%);
+  box-shadow:0 0 0 7px rgba(200,163,90,.18),0 0 0 8px rgba(200,163,90,.5),0 14px 40px rgba(0,0,0,.55);
+  display:grid;place-items:center;position:relative;
+  animation:breathe 2.6s ease-in-out infinite;
+}
+.seal::before{
+  content:"";position:absolute;inset:11px;border-radius:50%;
+  border:1.5px solid rgba(60,38,6,.55);
+}
+.seal span{
+  font-family:var(--display);font-size:42px;font-weight:700;
+  color:#3a2606;text-shadow:0 1px 0 rgba(255,255,255,.35);line-height:1;
+  direction:rtl;
+}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+.cover-hint{font-size:20px;color:var(--brass-soft);letter-spacing:.02em}
+
+/* ---------- زر الصوت ---------- */
+.sound{
+  position:fixed;top:14px;left:14px;z-index:60;width:44px;height:44px;border-radius:50%;
+  background:rgba(11,22,48,.78);border:1px solid rgba(200,163,90,.6);color:var(--brass-soft);
+  display:none;place-items:center;cursor:pointer;backdrop-filter:blur(6px);
+}
+body.opened .sound{display:grid}
+.sound svg{width:21px;height:21px}
+.sound .off{display:none}
+.sound.muted .on{display:none}
+.sound.muted .off{display:block}
+
+/* ---------- عام ---------- */
+section{padding:72px 24px}
+.wrap{max-width:520px;margin:0 auto}
+.alt{background:linear-gradient(180deg,var(--navy),var(--night))}
+h2{
+  font-family:var(--display);font-weight:700;font-size:34px;line-height:1.5;
+  color:var(--brass-soft);margin-bottom:26px;
+}
+.rule{
+  display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 26px;
+  width:180px;color:var(--brass);
+}
+.rule::before,.rule::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--brass))}
+.rule::after{background:linear-gradient(270deg,transparent,var(--brass))}
+.rule i{width:8px;height:8px;background:var(--brass);transform:rotate(45deg);display:block}
+.dim{color:var(--mist-dim)}
+
+/* ---------- البداية ---------- */
+.hero{padding-top:64px}
+.verse{font-size:23px;line-height:2.1;color:var(--brass-soft);margin-bottom:38px}
+.photo{
+  position:relative;width:min(300px,78vw);margin:0 auto 40px;
+}
+.photo::before{
+  content:"";position:absolute;inset:-12px;border:1px solid rgba(200,163,90,.65);border-radius:34px;
+}
+.photo img{
+  display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;
+  box-shadow:0 18px 50px rgba(0,0,0,.5);
+}
+.kicker{font-size:21px;color:var(--mist-dim);margin-bottom:2px}
+.names{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(46px,14vw,70px);line-height:1.45;color:var(--mist);
+  text-shadow:0 2px 24px rgba(200,163,90,.25);
+}
+.when{margin-top:8px;font-size:22px;color:var(--brass-soft)}
+
+/* ---------- نص الدعوة ---------- */
+.family{margin:18px 0}
+.family .role{font-size:19px;color:var(--mist-dim);line-height:1.5}
+.family .who{font-family:var(--display);font-size:29px;font-weight:700;color:var(--mist);line-height:1.7}
+.invite-line{font-size:21px;margin-top:26px}
+.couple-line{font-family:var(--display);font-size:36px;font-weight:700;color:var(--brass-soft);line-height:1.6;margin:6px 0}
+
+/* ---------- الموعد ---------- */
+.dateRow{
+  display:flex;justify-content:center;align-items:center;gap:0;margin:6px auto 22px;
+  max-width:360px;direction:rtl;
+}
+.dateRow div{flex:1;padding:4px 10px}
+.dateRow div+div{border-right:1px solid rgba(200,163,90,.55)}
+.dateRow .big{font-family:var(--display);font-size:64px;line-height:1.2;color:var(--mist);font-weight:700}
+.dateRow .sm{font-size:24px;color:var(--brass-soft)}
+.time{font-size:23px;margin-bottom:22px}
+.venue{font-family:var(--display);font-size:32px;font-weight:700;color:var(--mist);line-height:1.6}
+.addr{margin:2px 0 26px;font-size:20px}
+.btn{
+  display:inline-block;text-decoration:none;cursor:pointer;
+  font-family:var(--body);font-size:21px;font-weight:700;
+  padding:13px 30px;border-radius:999px;
+  border:1.5px solid var(--brass);color:var(--brass-soft);background:transparent;
+  transition:background .25s,color .25s;
+}
+.btn:hover{background:var(--brass);color:var(--night)}
+
+/* ---------- العد التنازلي ---------- */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:420px;margin:0 auto}
+.count div{
+  border:1px solid rgba(200,163,90,.55);border-radius:14px;padding:14px 4px 10px;
+  background:rgba(255,255,255,.03);
+}
+.count b{display:block;font-family:var(--body);font-size:38px;line-height:1.2;color:var(--mist)}
+.count span{font-size:17px;color:var(--brass-soft)}
+.count-done{display:none;font-family:var(--display);font-size:32px;color:var(--brass-soft)}
+
+/* ---------- التقويم ---------- */
+.cal{max-width:380px;margin:0 auto;direction:rtl}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px 0}
+.cal-grid .h{font-size:16px;color:var(--brass-soft);padding-bottom:6px;border-bottom:1px solid rgba(200,163,90,.4);margin-bottom:4px}
+.cal-grid .d{font-size:20px;height:42px;display:grid;place-items:center;color:var(--mist)}
+.cal-grid .d.on{
+  background:var(--brass);color:var(--night);font-weight:700;border-radius:50%;
+  width:42px;margin:0 auto;box-shadow:0 0 0 4px rgba(200,163,90,.25);
+}
+.cal-note{margin-top:18px;font-size:20px}
+
+/* ---------- تأكيد الحضور ---------- */
+form{max-width:440px;margin:30px auto 0;text-align:right}
+label{display:block;font-size:19px;color:var(--brass-soft);margin:16px 0 4px}
+input,select,textarea{
+  width:100%;font-family:var(--body);font-size:20px;color:var(--mist);
+  background:var(--navy-2);border:1px solid rgba(200,163,90,.4);border-radius:12px;
+  padding:11px 14px;direction:rtl;
+}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--brass) 50%),linear-gradient(135deg,var(--brass) 50%,transparent 50%);background-position:18px 52%,12px 52%;background-size:6px 6px;background-repeat:no-repeat;padding-left:38px}
+textarea{min-height:110px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#7f8cab}
+.submit{width:100%;margin-top:26px;background:var(--brass);color:var(--night);border-color:var(--brass);font-size:22px}
+.submit:hover{background:var(--brass-soft)}
+.err{display:none;color:#ffb4a8;font-size:18px;margin-top:6px}
+.thanks{display:none;max-width:440px;margin:30px auto 0;padding:22px;border:1px solid rgba(200,163,90,.6);border-radius:16px;font-size:21px;color:var(--brass-soft)}
+
+footer{padding:44px 24px 56px;font-size:20px;color:var(--mist-dim);border-top:1px solid rgba(200,163,90,.25)}
+footer b{font-family:var(--display);font-size:28px;color:var(--mist);display:block;line-height:1.6}
+
+@media (max-width:380px){
+  body{font-size:18px}
+  .dateRow .big{font-size:54px}
+  .count b{font-size:32px}
+}
+@media (prefers-reduced-motion:reduce){
+  .seal{animation:none}
+  .door,.cover-center{transition-duration:.01s}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body class="locked">
+
+<!-- الغلاف -->
+<div class="cover" id="cover">
+  <div class="door l"></div>
+  <div class="door r"></div>
+  <div class="cover-center">
+    <button class="seal" id="seal" aria-label="افتح الدعوة"><span>أ &amp; ت</span></button>
+    <p class="cover-hint">اضغط على الختم لفتح الدعوة</p>
+  </div>
+</div>
+
+<audio id="song" src="song.mp3" loop preload="none"></audio>
+<button class="sound" id="sound" aria-label="تشغيل أو إيقاف الموسيقى">
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+  <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>
+</button>
+
+<main>
+  <!-- البداية -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا<br>لِّتَسْكُنُوا إِلَيْهَا ﴾</p>
+      <div class="photo"><img src="couple.jpg" alt="أحمد وتسنيم"></div>
+      <p class="kicker">دعوة زفاف</p>
+      <h1 class="names">أحمد &amp; تسنيم</h1>
+      <p class="when">السبت • ١٢ ديسمبر ٢٠٢٦</p>
+    </div>
+  </section>
+
+  <!-- نص الدعوة -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="rule"><i></i></div>
+      <h2>تتشرف عائلتا</h2>
+      <div class="family">
+        <p class="role">والد العريس</p>
+        <p class="who">الحاج يوسف عبدالرحيم منصور</p>
+      </div>
+      <div class="family">
+        <p class="role">والد العروسة</p>
+        <p class="who">الحاج يحيى فخري عبدالعال</p>
+      </div>
+      <p class="invite-line">بدعوة سيادتكم لحضور حفل زفاف نجليهما</p>
+      <p class="couple-line">أحمد &amp; تسنيم</p>
+      <p class="invite-line">دامت الأفراح في دياركم العامرة</p>
+    </div>
+  </section>
+
+  <!-- الموعد والمكان -->
+  <section>
+    <div class="wrap">
+      <h2>موعد ومكان الحفل</h2>
+      <div class="dateRow">
+        <div><p class="sm">السبت</p></div>
+        <div><p class="big">١٢</p></div>
+        <div><p class="sm">ديسمبر ٢٠٢٦</p></div>
+      </div>
+      <p class="time">الساعة ٧:٠٠ مساءً</p>
+      <p class="venue">قاعة لاجونا</p>
+      <p class="addr dim">طريق المراسي - الأقصر</p>
+      <a class="btn" href="https://maps.app.goo.gl/rnwKJycVThmvvRMeA" target="_blank" rel="noopener">📍 موقع القاعة على الخريطة</a>
+    </div>
+  </section>
+
+  <!-- العد التنازلي -->
+  <section class="alt">
+    <div class="wrap">
+      <h2>العد التنازلي للفرحة</h2>
+      <div class="count" id="count" aria-live="off">
+        <div><b id="cd-d">٠٠</b><span>يوم</span></div>
+        <div><b id="cd-h">٠٠</b><span>ساعة</span></div>
+        <div><b id="cd-m">٠٠</b><span>دقيقة</span></div>
+        <div><b id="cd-s">٠٠</b><span>ثانية</span></div>
+      </div>
+      <p class="count-done" id="count-done">الفرحة بدأت، نتشرف بحضوركم</p>
+    </div>
+  </section>
+
+  <!-- التقويم -->
+  <section>
+    <div class="wrap">
+      <h2>احفظ التاريخ</h2>
+      <div class="cal">
+        <p class="dim" style="font-size:22px;margin-bottom:12px">ديسمبر ٢٠٢٦</p>
+        <div class="cal-grid" id="cal"></div>
+        <p class="cal-note">السبت ١٢ ديسمبر • ٧:٠٠ مساءً</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- تأكيد الحضور -->
+  <section class="alt">
+    <div class="wrap">
+      <h2>تهنئة العروسين</h2>
+      <p class="dim">يسعدنا أن تترك رسالة تهنئة للعروسين</p>
+      <form id="rsvp" novalidate>
+        <label for="name">الاسم</label>
+        <input id="name" name="name" type="text" placeholder="اكتب اسمك" autocomplete="name">
+        <p class="err" id="err">من فضلك اكتب اسمك قبل الإرسال.</p>
+
+        <label for="msg">رسالة التهنئة</label>
+        <textarea id="msg" name="msg" placeholder="اكتب تهنئتك للعروسين"></textarea>
+        <p class="err" id="err2">من فضلك اكتب رسالة التهنئة قبل الإرسال.</p>
+
+        <button class="btn submit" type="submit">إرسال التهنئة</button>
+      </form>
+      <p class="thanks" id="thanks">شكراً لتهنئتك الجميلة! في انتظار تشريفكم لنا يوم الفرح 🤍</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <b>أحمد &amp; تسنيم</b>
+  ١٢ / ١٢ / ٢٠٢٦
+</footer>
+
+<script>
+(function(){
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(v){return String(v).replace(/\d/g,function(d){return AR[d]})}
+
+  /* ---- فتح الدعوة ---- */
+  var cover=document.getElementById('cover'),
+      seal=document.getElementById('seal'),
+      song=document.getElementById('song'),
+      soundBtn=document.getElementById('sound');
+
+  function setMuted(m){soundBtn.classList.toggle('muted',m)}
+  setMuted(true);
+
+  seal.addEventListener('click',function(){
+    cover.classList.add('open');
+    document.body.classList.remove('locked');
+    document.body.classList.add('opened');
+    try{
+      var p=song.play();
+      if(p&&p.then){p.then(function(){setMuted(false)}).catch(function(){setMuted(true)})}
+    }catch(e){setMuted(true)}
+    setTimeout(function(){cover.style.display='none'},1500);
+  });
+
+  soundBtn.addEventListener('click',function(){
+    if(song.paused){
+      var p=song.play();
+      if(p&&p.then){p.then(function(){setMuted(false)}).catch(function(){})}
+      else setMuted(false);
+    }else{song.pause();setMuted(true)}
+  });
+
+  /* ---- العد التنازلي (الأقصر UTC+2) ---- */
+  var target=new Date('2026-12-12T19:00:00+02:00').getTime();
+  var els={d:document.getElementById('cd-d'),h:document.getElementById('cd-h'),
+           m:document.getElementById('cd-m'),s:document.getElementById('cd-s')};
+  function pad(n){return ar(n<10?'0'+n:n)}
+  function tick(){
+    var diff=target-Date.now();
+    if(diff<=0){
+      document.getElementById('count').style.display='none';
+      document.getElementById('count-done').style.display='block';
+      return false;
+    }
+    var s=Math.floor(diff/1000);
+    els.d.textContent=pad(Math.floor(s/86400));
+    els.h.textContent=pad(Math.floor(s%86400/3600));
+    els.m.textContent=pad(Math.floor(s%3600/60));
+    els.s.textContent=pad(s%60);
+    return true;
+  }
+  if(tick()){var t=setInterval(function(){if(!tick())clearInterval(t)},1000)}
+
+  /* ---- التقويم: ديسمبر ٢٠٢٦ ---- */
+  var cal=document.getElementById('cal'),
+      heads=['أحد','إثنين','ثلاثاء','أربعاء','خميس','جمعة','سبت'],
+      first=new Date(2026,11,1).getDay(),
+      days=31,html='';
+  heads.forEach(function(h){html+='<div class="h">'+h+'</div>'});
+  for(var i=0;i<first;i++)html+='<div></div>';
+  for(var d=1;d<=days;d++){
+    html+='<div class="d'+(d===12?' on':'')+'">'+ar(d)+'</div>';
+  }
+  cal.innerHTML=html;
+
+  /* ---- تأكيد الحضور عبر واتساب ---- */
+  var PHONE='201151945118';
+  var form=document.getElementById('rsvp'),
+      err=document.getElementById('err'),
+      thanks=document.getElementById('thanks');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim(),
+        msg=document.getElementById('msg').value.trim();
+    var err2=document.getElementById('err2');
+    err.style.display=name?'none':'block';
+    err2.style.display=msg?'none':'block';
+    if(!name){document.getElementById('name').focus();return}
+    if(!msg){document.getElementById('msg').focus();return}
+    var text='السلام عليكم ورحمة الله،\nأنا '+name+'، وأتقدم بخالص التهنئة للعروسين أحمد & تسنيم بمناسبة زفافهما.\n\n'+msg;
+    var url='https://wa.me/'+PHONE+'?text='+encodeURIComponent(text);
+    var w=window.open(url,'_blank');
+    if(!w)window.location.href=url;
+    form.style.display='none';
+    thanks.style.display='block';
+  });
+})();
+</script>
+</body>
+</html>
